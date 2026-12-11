@@ -1,0 +1,28 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Model files
+*.pt
+*.pth
+*.onnx
+
+# Dataset files
+data/raw/
+data/processed/
+
+# IDE
+.vscode/
